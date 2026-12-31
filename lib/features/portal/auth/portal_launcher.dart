@@ -1,5 +1,5 @@
 // 1. Add the main Flutter Material import (FIXES ALL UI ERRORS)
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // 2. Fix your project imports using package syntax
 import 'package:lavasaas/app/theme/app_theme.dart';

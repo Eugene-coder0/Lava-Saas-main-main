@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lavasaas/features/portal/admin/admin_dashboard.dart';
 import 'package:lavasaas/features/portal/class_teacher/class_teacher_dashboard.dart';
 import 'package:lavasaas/features/portal/subject_teacher/subject_teacher_dashboard.dart';
